@@ -1,0 +1,31 @@
+nom_centre,wilaya,type,nb_consultations,age_moyen,capacite_lits,taux_utilisation_estime
+Centre de Santé Dar Naim,Nouakchott Nord,Centre de santé,7313,50.4,27,0.3705
+Hôpital Régional d'Aioun,Hodh El Gharbi,Hôpital régional,7319,50.3,37,0.2706
+Centre Médical de Tidjikja,Tagant,CM,7453,50.4,38,0.2683
+Hôpital Régional de Kiffa,Assaba,Hôpital régional,7341,50.4,40,0.2511
+Centre Médical de Sebkha,Nouakchott Ouest,CM,7302,50.0,42,0.2378
+Centre de Santé de Sélibaby,Guidimakha,Centre de santé,7215,50.3,43,0.2295
+Hôpital National de Nouakchott,Nouakchott Ouest,Hôpital régional,7395,50.2,46,0.2199
+Centre de Santé de Tevragh Zeina,Nouakchott Ouest,Centre de santé,7377,50.3,56,0.1802
+Centre Médical de Keur-Macène,Trarza,CM,7350,50.5,70,0.1436
+Hôpital Régional d’Atar,Adrar,Hôpital régional,7523,50.3,73,0.141
+Centre Médical de F’Derik,Tiris Zemmour,CM,7430,50.0,76,0.1337
+Hôpital Régional de Kaédi,Gorgol,Hôpital régional,7255,50.0,75,0.1323
+Centre de Santé de Chami,Inchiri,Centre de santé,7333,50.1,78,0.1286
+Centre de Santé de Moudjeria,Tagant,Centre de santé,7409,50.6,82,0.1236
+Centre Médical de Riyad,Nouakchott Sud,CM,7473,49.8,87,0.1175
+Hôpital Régional de Zouérate,Tiris Zemmour,Hôpital régional,7372,50.3,89,0.1133
+Centre de Santé El Mina,Nouakchott Sud,Centre de santé,7373,50.8,90,0.1121
+Hôpital Régional d'Aleg,Brakna,Hôpital régional,7322,50.8,91,0.1101
+Centre Médical de Néma,Hodh El Chargui,CM,7426,50.4,94,0.1081
+Centre Médical de Nouadhibou Nord,Dakhlet Nouadhibou,CM,7230,49.7,100,0.0989
+Hôpital Régional de Sélibaby,Guidimakha,Hôpital régional,7375,50.3,108,0.0934
+Centre de Santé d'Aioun,Hodh El Gharbi,Centre de santé,7243,50.3,112,0.0885
+Centre de Santé d’Atar,Adrar,Centre de santé,7220,50.5,113,0.0874
+Hôpital Régional de Néma,Hodh El Chargui,Hôpital régional,7198,50.8,117,0.0842
+Hôpital Régional de Nouadhibou,Dakhlet Nouadhibou,Hôpital régional,7368,50.4,121,0.0833
+Hôpital Régional d’Akjoujt,Inchiri,Hôpital régional,7270,50.4,122,0.0815
+Centre de Santé de Boghé,Brakna,Centre de santé,7272,50.2,127,0.0783
+Centre Médical de Kaédi,Gorgol,CM,7261,50.3,128,0.0776
+Centre Médical de Kankossa,Assaba,CM,7326,50.1,137,0.0732
+Hôpital Régional de Rosso,Trarza,Hôpital régional,7284,50.4,149,0.0669

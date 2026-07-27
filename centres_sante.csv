@@ -1,0 +1,31 @@
+id_centre,Nom du centre,Ville,Wilaya,Type,capacite_lits
+1,Centre de Santé El Mina,Nouakchott,Nouakchott Sud,Centre de santé,90
+2,Hôpital National de Nouakchott,Nouakchott,Nouakchott Ouest,Hôpital régional,46
+3,Centre Médical de Sebkha,Sebkha,Nouakchott Ouest,CM,42
+4,Centre de Santé Dar Naim,Dar Naim,Nouakchott Nord,Centre de santé,27
+5,Hôpital Régional de Rosso,Rosso,Trarza,Hôpital régional,149
+6,Centre Médical de Keur-Macène,Keur-Macène,Trarza,CM,70
+7,Centre de Santé de Boghé,Boghé,Brakna,Centre de santé,127
+8,Hôpital Régional d'Aleg,Aleg,Brakna,Hôpital régional,91
+9,Centre Médical de Kaédi,Kaédi,Gorgol,CM,128
+10,Hôpital Régional de Kaédi,Kaédi,Gorgol,Hôpital régional,75
+11,Centre de Santé de Sélibaby,Sélibaby,Guidimakha,Centre de santé,43
+12,Hôpital Régional de Sélibaby,Sélibaby,Guidimakha,Hôpital régional,108
+13,Centre Médical de Kankossa,Kankossa,Assaba,CM,137
+14,Hôpital Régional de Kiffa,Kiffa,Assaba,Hôpital régional,40
+15,Centre de Santé d'Aioun,Aioun El Atrouss,Hodh El Gharbi,Centre de santé,112
+16,Hôpital Régional d'Aioun,Aioun El Atrouss,Hodh El Gharbi,Hôpital régional,37
+17,Centre Médical de Néma,Néma,Hodh El Chargui,CM,94
+18,Hôpital Régional de Néma,Néma,Hodh El Chargui,Hôpital régional,117
+19,Centre de Santé d’Atar,Atar,Adrar,Centre de santé,113
+20,Hôpital Régional d’Atar,Atar,Adrar,Hôpital régional,73
+21,Centre Médical de Tidjikja,Tidjikja,Tagant,CM,38
+22,Centre de Santé de Moudjeria,Moudjeria,Tagant,Centre de santé,82
+23,Hôpital Régional de Zouérate,Zouérate,Tiris Zemmour,Hôpital régional,89
+24,Centre Médical de F’Derik,F’Derik,Tiris Zemmour,CM,76
+25,Centre de Santé de Chami,Chami,Inchiri,Centre de santé,78
+26,Hôpital Régional d’Akjoujt,Akjoujt,Inchiri,Hôpital régional,122
+27,Centre Médical de Nouadhibou Nord,Nouadhibou,Dakhlet Nouadhibou,CM,100
+28,Hôpital Régional de Nouadhibou,Nouadhibou,Dakhlet Nouadhibou,Hôpital régional,121
+29,Centre de Santé de Tevragh Zeina,Tevragh Zeina,Nouakchott Ouest,Centre de santé,56
+30,Centre Médical de Riyad,Riyad,Nouakchott Sud,CM,87
